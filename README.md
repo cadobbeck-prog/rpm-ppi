@@ -50,20 +50,9 @@ Use Chrome/Edge **Device Mode** or print report from desktop.
 8. **Print report** opens a branded HTML report with photos → browser **Print → Save as PDF**.
 9. Capture **tech + customer signatures** and dates. Disclaimers match the Excel form only (no extra legal language invented).
 
-## Demo job (prefilled)
+## New job
 
-| Field | Value |
-|--------|--------|
-| Vehicle | 2013 Ford F-550 Super Duty mechanic crane |
-| Mileage IN | 86067 |
-| Location | Vos Auto Hickman |
-| Client | Battle Born Medivac / Brad Kitts |
-| Tech | Casey Dobbeck |
-| Date | 2026-09-16 |
-| Fee | $650 |
-| Shop | RPM Services |
-
-Use **Reset demo job** to clear results and restore this header.
+The app opens with a blank job header. Use **Reset** to clear results, photos and the header for a new inspection.
 
 ## Files
 
