@@ -16,20 +16,20 @@
   }
 
   const DEMO = {
-    year: '2013',
-    make: 'Ford',
-    model: 'F-550 Super Duty mechanic crane',
+    year: '',
+    make: '',
+    model: '',
     licStk: '',
-    vin: '1FDUF5GT3DEB38178',
-    mileageIn: '86067',
+    vin: '',
+    mileageIn: '',
     mileageOut: '',
-    shopName: 'RPM Services',
+    shopName: '',
     shopAddress: '',
-    date: '2026-09-16',
-    tech: 'Casey Dobbeck',
-    client: 'Battle Born Medivac / Brad Kitts',
-    dealerLocation: 'Vos Auto Hickman',
-    fee: '650',
+    date: '',
+    tech: '',
+    client: '',
+    dealerLocation: '',
+    fee: '',
   };
 
   let db = null;
@@ -110,10 +110,10 @@
 
   function escapeHtml(s) {
     return String(s == null ? '' : s)
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;');
+      .replace(/&/g, '&')
+      .replace(/</g, '<')
+      .replace(/>/g, '>')
+      .replace(/"/g, '"');
   }
 
   function compressImage(file) {
@@ -632,12 +632,12 @@
   }
 
   function resetDemo() {
-    if (!confirm('Reset to demo job and clear all results/photos?')) return;
+    if (!confirm('Start a new blank job and clear all results/photos?')) return;
     state = blankState();
     fillHeaderForm();
     fullRerender();
     saveNow(true);
-    toast('Demo job loaded');
+    toast('Blank job ready');
   }
 
   function fullRerender() {
@@ -939,7 +939,7 @@
     if ('serviceWorker' in navigator) {
       try { await navigator.serviceWorker.register('./sw.js'); } catch (_) {}
     }
-    toast(had ? 'Resumed saved inspection' : 'Demo job ready');
+    toast(had ? 'Resumed saved inspection' : 'Blank job ready');
   }
 
   init();
