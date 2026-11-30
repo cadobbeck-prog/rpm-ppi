@@ -1,5 +1,5 @@
 /* Minimal offline cache for RPM PPI static assets — network-first so field updates land */
-const CACHE = 'rpm-ppi-v7';
+const CACHE = 'rpm-ppi-v8';
 const ASSETS = [
   './',
   './index.html',
